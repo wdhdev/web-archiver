@@ -18,7 +18,7 @@
   "homepage": "https://github.com/wdhdev/web-archiver#readme",
   "dependencies": {
     "@sentry/node": "^7.91.0",
-    "body-parser": "^1.20.2",
+    "body-parser": "^2.2.2",
     "cors": "^2.8.5",
     "dotenv": "^16.3.1",
     "ejs": "^3.1.9",
